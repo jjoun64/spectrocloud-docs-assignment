@@ -14,6 +14,15 @@ Speaking of commands, kubectl is the CLI that is used to interact with k8s. The 
 
 # References
 
-- https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#-strong-getting-started-strong-
-
 - [What is Kubernetes](https://kubernetes.io/docs/concepts/overview/)
+- [Cluster Architecture](https://kubernetes.io/docs/concepts/architecture/)
+- [Kubernetes Node Vs. Pod Vs. Cluster: What’s The Difference?](https://www.geeksforgeeks.org/devops/kubernetes-node-vs-pod-vs-cluster/)
+- [Command line tool (kubectl)](https://kubernetes.io/docs/reference/kubectl/)
+- [Kubectl Cheat Sheet](https://www.k8s.guide/kubectl-cheatsheet)
+- [Troubleshooting Kubernetes](https://www.k8s.guide/troubleshooting)
+- [Kubernetes troubleshooting: 6 ways to find and fix issues](https://www.redhat.com/en/blog/kubernetes-troubleshooting)
+- [Debug Pods](https://kubernetes.io/docs/tasks/debug/debug-application/debug-pods/)
+- [Debug Pods](https://kubernetes.io/docs/tasks/debug/debug-application/debug-pods/)
+- [kubectl logs](https://kubernetes.io/docs/reference/kubectl/generated/kubectl_logs/)
+- [How To kubectl Exec Into Pod?](https://www.geeksforgeeks.org/devops/how-to-kubectl-exec-into-pod/)
+- [kubectl debug](https://kubernetes.io/docs/reference/kubectl/generated/kubectl_debug/)
