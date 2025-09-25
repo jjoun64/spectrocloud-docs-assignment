@@ -1,5 +1,15 @@
 # Debug Operations in Kubernetes
 
+A Kubernetes installation consists of at least one cluster, which executes containerized applications through worker machines called nodes. A Kubernetes cluster has two main components: A control plane and one or more worker nodes. Each node represents a physical machine or a virtual machine that a cloud provider hosts. 
+
+A node controls one or more Pods. Each Pod can hold one or more containers. A container bundles the code for an application and its dependencies. It also launches the application.
+
+The control plane, also known as the master node, controls the nodes and pods through the Kubernetes API server.
+
+An open source project, Kubernetes operates on a wide variety of cloud platforms, including major providers like AWS, Google Cloud, and Azure, and on-premises environments.
+
+## Kubernetes Command Line Interface Tool
+
 Kubernetes contains several commands, sometimes we can use these commands to do things. A good command to know is kubectl get pods which is used to get a list of all pods that are available and what their status is. Just rememember that when you use this command tat you may have to specify the `namespace`.
 
 ```shell
@@ -14,6 +24,14 @@ Speaking of commands, kubectl is the CLI that is used to interact with k8s. The 
 
 # References
 
-- https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#-strong-getting-started-strong-
-
-- [What is Kubernetes](https://kubernetes.io/docs/concepts/overview/) 
+- [What is Kubernetes](https://kubernetes.io/docs/concepts/overview/)
+- [Cluster Architecture](https://kubernetes.io/docs/concepts/architecture/)
+- [Kubernetes Node Vs. Pod Vs. Cluster: What’s The Difference?](https://www.geeksforgeeks.org/devops/kubernetes-node-vs-pod-vs-cluster/)
+- [Command line tool (kubectl)](https://kubernetes.io/docs/reference/kubectl/)
+- [Kubectl Cheat Sheet](https://www.k8s.guide/kubectl-cheatsheet)
+- [Troubleshooting Kubernetes](https://www.k8s.guide/troubleshooting)
+- [Kubernetes troubleshooting: 6 ways to find and fix issues](https://www.redhat.com/en/blog/kubernetes-troubleshooting)
+- [Debug Pods](https://kubernetes.io/docs/tasks/debug/debug-application/debug-pods/)
+- [kubectl logs](https://kubernetes.io/docs/reference/kubectl/generated/kubectl_logs/)
+- [How To kubectl Exec Into Pod?](https://www.geeksforgeeks.org/devops/how-to-kubectl-exec-into-pod/)
+- [kubectl debug](https://kubernetes.io/docs/reference/kubectl/generated/kubectl_debug/)
