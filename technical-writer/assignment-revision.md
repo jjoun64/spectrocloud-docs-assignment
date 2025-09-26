@@ -15,23 +15,23 @@ Use the following `kubectl` CLI commands to troubleshoot Pods and containers.
 
 | Command | Description |
 | ------------- | --------------- |
-| `kubectl get pods` | Lists all Pods along with their status |
+| `kubectl get pods` | Lists all Pods with their status |
 | `kubectl logs` | Retrieves and displays logs from main container |
 | `kubectl exec` | Executes commands inside a container, which enables interacting with its internal processes |
-| `kubectl debug` | Creates an interactive debugging session so you can manually perform debugging tasks |
+| `kubectl debug` | Creates an interactive debugging session to manually perform debugging tasks |
 
-**Table 1:** `kubectl` troubleshooting commands information
+**Table 1:** Information for selected `kubectl` CLI debugging commands
 
 ## Troubleshoot Pods and Containers
 
-Use the following commands to debug Pods and containers.
+Use the following `kubectl` CLI commands to debug Pods and containers.
 - `kubectal get pods`
 - `kubectl logs`
 - `kubectl exec`
 
 ### `kubectal get pods`
 
-Start with the `kubectal get pods` command to debug Pods and containers. You can use this command to identify the Pods that are malfunctioning. 
+Start with the `kubectal get pods` command. Use it to identify the Pods that are malfunctioning. 
 
 **Note**: You might need to add `namespace` to the `kubectal get pods` command to  successfully execute it:
 
@@ -40,17 +40,30 @@ kubectl get pods --namespace <namespace>
 ```
 ### `kubectl logs`
 
-Next, use the `kubectl logs` command to retrieve the logs of a specific pod. Execute this command when you need to review what happened when a Pod malfunctioned. 
+Next, use the `kubectl logs` command to retrieve the logs for a specific pod. Execute this command if you need to review what happened when a Pod malfunctioned.  
 
 ### `kubectl exec`
 
-Finally, use the `kubectl exec` command to debug the container for the Pod from the inside and explore the environment of the container. Also, review other log files and the configurations of your Kubernetes installation.
+Finally, use the `kubectl exec` command to debug the container for the Pod from the inside and explore its environment. 
+
+Also, review other log files and the configurations for your Kubernetes installation.
 
 **Note:** The `kubectl debug` command is another option to consider when you debug a container. You can use it to create a clone of a Pod that does not terminate if an error occurs inside of the container.
 
 # References
 
 - [What is Kubernetes](https://kubernetes.io/docs/concepts/overview/)
+- [Cluster Architecture](https://kubernetes.io/docs/concepts/architecture/)
+- [Kubernetes Node Vs. Pod Vs. Cluster: What’s The Difference?](https://www.geeksforgeeks.org/devops/kubernetes-node-vs-pod-vs-cluster/)
+- [Command line tool (kubectl)](https://kubernetes.io/docs/reference/kubectl/)
+- [Kubectl Cheat Sheet](https://www.k8s.guide/kubectl-cheatsheet)
+- [Troubleshooting Kubernetes](https://www.k8s.guide/troubleshooting)
+- [Kubernetes troubleshooting: 6 ways to find and fix issues](https://www.redhat.com/en/blog/kubernetes-troubleshooting)
+- [Debug Pods](https://kubernetes.io/docs/tasks/debug/debug-application/debug-pods/)
+- [Debug Pods](https://kubernetes.io/docs/tasks/debug/debug-application/debug-pods/)
+- [kubectl logs](https://kubernetes.io/docs/reference/kubectl/generated/kubectl_logs/)
+- [How To kubectl Exec Into Pod?](https://www.geeksforgeeks.org/devops/how-to-kubectl-exec-into-pod/)
+- [kubectl debug](https://kubernetes.io/docs/reference/kubectl/generated/kubectl_debug/)
 - [Cluster Architecture](https://kubernetes.io/docs/concepts/architecture/)
 - [Kubernetes Node Vs. Pod Vs. Cluster: What’s The Difference?](https://www.geeksforgeeks.org/devops/kubernetes-node-vs-pod-vs-cluster/)
 - [Command line tool (kubectl)](https://kubernetes.io/docs/reference/kubectl/)
