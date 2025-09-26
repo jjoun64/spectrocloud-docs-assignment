@@ -37,11 +37,15 @@ Start with the `kubectal get pods` command to debug Pods and containers. You can
 
 ```shell
 kubectl get pods --namespace <namespace>
+kubectl get pods --namespace <namespace>
 ```
+### `kubectl logs`
 ### `kubectl logs`
 
 Next, use the `kubectl logs` command to retrieve the logs of a specific pod. Execute this command when you need to review what happened when a Pod malfunctioned. 
+Next, use the `kubectl logs` command to retrieve the logs of a specific pod. Execute this command when you need to review what happened when a Pod malfunctioned. 
 
+### `kubectl exec`
 ### `kubectl exec`
 
 Finally, use the `kubectl exec` command to debug the container for the Pod from the inside and explore the environment of the container. Also, review other log files and the configurations of your Kubernetes installation.
@@ -51,6 +55,17 @@ Finally, use the `kubectl exec` command to debug the container for the Pod from 
 # References
 
 - [What is Kubernetes](https://kubernetes.io/docs/concepts/overview/)
+- [Cluster Architecture](https://kubernetes.io/docs/concepts/architecture/)
+- [Kubernetes Node Vs. Pod Vs. Cluster: What’s The Difference?](https://www.geeksforgeeks.org/devops/kubernetes-node-vs-pod-vs-cluster/)
+- [Command line tool (kubectl)](https://kubernetes.io/docs/reference/kubectl/)
+- [Kubectl Cheat Sheet](https://www.k8s.guide/kubectl-cheatsheet)
+- [Troubleshooting Kubernetes](https://www.k8s.guide/troubleshooting)
+- [Kubernetes troubleshooting: 6 ways to find and fix issues](https://www.redhat.com/en/blog/kubernetes-troubleshooting)
+- [Debug Pods](https://kubernetes.io/docs/tasks/debug/debug-application/debug-pods/)
+- [Debug Pods](https://kubernetes.io/docs/tasks/debug/debug-application/debug-pods/)
+- [kubectl logs](https://kubernetes.io/docs/reference/kubectl/generated/kubectl_logs/)
+- [How To kubectl Exec Into Pod?](https://www.geeksforgeeks.org/devops/how-to-kubectl-exec-into-pod/)
+- [kubectl debug](https://kubernetes.io/docs/reference/kubectl/generated/kubectl_debug/)
 - [Cluster Architecture](https://kubernetes.io/docs/concepts/architecture/)
 - [Kubernetes Node Vs. Pod Vs. Cluster: What’s The Difference?](https://www.geeksforgeeks.org/devops/kubernetes-node-vs-pod-vs-cluster/)
 - [Command line tool (kubectl)](https://kubernetes.io/docs/reference/kubectl/)
