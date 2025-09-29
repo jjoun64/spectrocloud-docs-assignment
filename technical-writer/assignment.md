@@ -1,12 +1,13 @@
 # Debug Operations in Kubernetes
 
-A Kubernetes installation consists of at least one cluster, which executes containerized applications through worker machines called nodes. A Kubernetes cluster has two main components: A control plane and one or more worker nodes. Each node represents a physical machine or a virtual machine that a cloud provider hosts. 
+`kubectl` is a Command Line Interface (CLI) tool that communicates with the Kubernetes API server. Administrators manage and interact with Kubernetes (also known as K8s) through it.
 
-A node controls one or more Pods. Each Pod can hold one or more containers. A container bundles the code for an application and its dependencies. It also launches the application.
+The `kubectl` CLI tool provides several commands that perform the following key functions:
 
-The control plane, also known as the master node, controls the nodes and pods through the Kubernetes API server.
-
-An open source project, Kubernetes operates on a wide variety of cloud platforms, including major providers like AWS, Google Cloud, and Azure, and on-premises environments.
+- Deploy applications to the cluster
+- Inspect and manage Kubernetes resources
+- Troubleshoot Kubernetes resources like Pods and containers
+- View logs
 
 ## Kubernetes Command Line Interface Tool
 
